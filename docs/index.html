@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Long Tail Scout — autonomous Solana long-tail agent</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>🦎 Long Tail Scout</h1>
+    <p class="sub">Autonomous agent scouting long-tail Solana tokens · <span class="attr">Data by Coingecko API</span></p>
+  </div>
+  <div class="meta">
+    <div id="mode">mode: …</div>
+    <div id="updated">updated: …</div>
+    <div id="wallet">agent wallet: …</div>
+  </div>
+</header>
+
+<main>
+  <section class="panel" id="portfolio-panel">
+    <h2>Paper Portfolio — $10,000 virtual</h2>
+    <div class="stats">
+      <div class="stat"><span>Equity</span><strong id="equity">–</strong></div>
+      <div class="stat"><span>PnL</span><strong id="pnl">–</strong></div>
+      <div class="stat"><span>vs SOL benchmark</span><strong id="bench">–</strong></div>
+      <div class="stat"><span>Cash</span><strong id="cash">–</strong></div>
+      <div class="stat"><span>SOL price</span><strong id="solprice">–</strong></div>
+    </div>
+    <canvas id="equity-chart" width="860" height="160"></canvas>
+    <table id="positions"><thead><tr><th>Token</th><th>Value</th><th>Entry</th><th>Now</th><th>PnL</th><th>Entry score</th></tr></thead><tbody></tbody></table>
+    <p class="attr">Data by Coingecko API</p>
+  </section>
+
+  <section class="panel">
+    <h2>Scout Feed — scored tokens</h2>
+    <div id="feed" class="grid"></div>
+    <p class="attr">Data by Coingecko API</p>
+  </section>
+
+  <section class="panel">
+    <h2>Agent Decision Log</h2>
+    <ul id="decisions"></ul>
+    <p class="attr">Data by Coingecko API</p>
+  </section>
+</main>
+
+<footer>
+  <p>Long Tail Scout — paper trading only, no real funds. Market data: <strong>Data by Coingecko API</strong>.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+.env
+node_modules/
+data/state.json
+data/history.json
+*.log
+.DS_Store
